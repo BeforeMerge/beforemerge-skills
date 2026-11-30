@@ -65,7 +65,7 @@ npx skills add BeforeMerge/beforemerge --skill nextjs-supabase-standards
 | `qual-handle-supabase-errors` | HIGH | Handle Supabase query errors explicitly |
 | `qual-revalidate-after-mutations` | HIGH | Use revalidatePath after server action mutations |
 | `qual-return-supabase-response-from-middleware` | HIGH | Return the supabaseResponse object unchanged from middleware |
-| `qual-query-builder-immutable` | HIGH | Remember the Supabase query builder is immutable |
+| `qual-query-builder-no-reuse` | MEDIUM | Build a fresh Supabase query for every request; never reuse a builder |
 | `qual-unique-migration-timestamps` | HIGH | Use unique, timestamped migration filenames |
 | `qual-use-error-tsx` | HIGH | Use error.tsx for route-level error boundaries |
 | `qual-enable-strict-mode` | HIGH | Enable strict mode in tsconfig.json |
